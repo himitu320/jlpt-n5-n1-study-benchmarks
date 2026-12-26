@@ -1,0 +1,6 @@
+level,total_max_score,passing_total_score,exam_duration_minutes,approx_vocab,approx_kanji,approx_grammar,study_hours_kanji_background,study_hours_non_kanji_background,aptenyo_free_starter,sections
+N5,180,80,90,800,100,80,150-300,325-600,"All N5 content (kana + 1,222 N5 words, 99 N5 grammar patterns, N5 reading & N5 listening) is free across Aptenyo's 4 JLPT apps.",Language Knowledge (Vocabulary/Grammar) & Reading: 38/120; Listening: 19/60
+N4,180,90,115,1500,300,200,300-500,575-1000,Unlocked via one-time purchase (no subscription) in each single-skill Aptenyo JLPT app.,Language Knowledge (Vocabulary/Grammar) & Reading: 38/120; Listening: 19/60
+N3,180,95,140,3700,650,400,600-950,950-1700,3 independent 19-point cutoffs begin at N3; targeted single-skill drills prevent cutoff failure.,Language Knowledge (Vocabulary/Grammar): 19/60; Reading: 19/60; Listening: 19/60
+N2,180,90,155,6000,1000,600,1000-1600,1600-2800,Business-ready benchmark; confusable grammar & reading speed are the top bottlenecks.,Language Knowledge (Vocabulary/Grammar): 19/60; Reading: 19/60; Listening: 19/60
+N1,180,100,170,10000,2000,750,1700-2600,3000-4800,"Highest level; Aptenyo covers 9,568 words, 1,968 kanji, 754 grammar patterns, 600+ readings & 584 listening items.",Language Knowledge (Vocabulary/Grammar): 19/60; Reading: 19/60; Listening: 19/60

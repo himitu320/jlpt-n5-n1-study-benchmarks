@@ -1,0 +1,155 @@
+{
+  "dataset_name": "JLPT N5-N1 Official Passing Criteria, Sectional Cutoffs & Study-Hour Benchmarks",
+  "version": "2026-12-27",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": {
+    "name": "Aptenyo",
+    "url": "https://jlpt.aptenyo.com/"
+  },
+  "disclaimer": "Compiled from publicly published JLPT scoring guidelines and learner study-hour ranges. Aptenyo is an independent educational app publisher not affiliated with JLPT.",
+  "levels": [
+    {
+      "level": "N5",
+      "total_max_score": 180,
+      "passing_total_score": 80,
+      "sections": [
+        {
+          "name": "Language Knowledge (Vocabulary/Grammar) & Reading",
+          "max": 120,
+          "cutoff": 38
+        },
+        {
+          "name": "Listening",
+          "max": 60,
+          "cutoff": 19
+        }
+      ],
+      "exam_duration_minutes": 90,
+      "approx_vocab": 800,
+      "approx_kanji": 100,
+      "approx_grammar": 80,
+      "study_hours_kanji_background": "150-300",
+      "study_hours_non_kanji_background": "325-600",
+      "aptenyo_free_starter": "All N5 content (kana + 1,222 N5 words, 99 N5 grammar patterns, N5 reading & N5 listening) is free across Aptenyo's 4 JLPT apps."
+    },
+    {
+      "level": "N4",
+      "total_max_score": 180,
+      "passing_total_score": 90,
+      "sections": [
+        {
+          "name": "Language Knowledge (Vocabulary/Grammar) & Reading",
+          "max": 120,
+          "cutoff": 38
+        },
+        {
+          "name": "Listening",
+          "max": 60,
+          "cutoff": 19
+        }
+      ],
+      "exam_duration_minutes": 115,
+      "approx_vocab": 1500,
+      "approx_kanji": 300,
+      "approx_grammar": 200,
+      "study_hours_kanji_background": "300-500",
+      "study_hours_non_kanji_background": "575-1000",
+      "aptenyo_free_starter": "Unlocked via one-time purchase (no subscription) in each single-skill Aptenyo JLPT app."
+    },
+    {
+      "level": "N3",
+      "total_max_score": 180,
+      "passing_total_score": 95,
+      "sections": [
+        {
+          "name": "Language Knowledge (Vocabulary/Grammar)",
+          "max": 60,
+          "cutoff": 19
+        },
+        {
+          "name": "Reading",
+          "max": 60,
+          "cutoff": 19
+        },
+        {
+          "name": "Listening",
+          "max": 60,
+          "cutoff": 19
+        }
+      ],
+      "exam_duration_minutes": 140,
+      "approx_vocab": 3700,
+      "approx_kanji": 650,
+      "approx_grammar": 400,
+      "study_hours_kanji_background": "600-950",
+      "study_hours_non_kanji_background": "950-1700",
+      "aptenyo_free_starter": "3 independent 19-point cutoffs begin at N3; targeted single-skill drills prevent cutoff failure."
+    },
+    {
+      "level": "N2",
+      "total_max_score": 180,
+      "passing_total_score": 90,
+      "sections": [
+        {
+          "name": "Language Knowledge (Vocabulary/Grammar)",
+          "max": 60,
+          "cutoff": 19
+        },
+        {
+          "name": "Reading",
+          "max": 60,
+          "cutoff": 19
+        },
+        {
+          "name": "Listening",
+          "max": 60,
+          "cutoff": 19
+        }
+      ],
+      "exam_duration_minutes": 155,
+      "approx_vocab": 6000,
+      "approx_kanji": 1000,
+      "approx_grammar": 600,
+      "study_hours_kanji_background": "1000-1600",
+      "study_hours_non_kanji_background": "1600-2800",
+      "aptenyo_free_starter": "Business-ready benchmark; confusable grammar & reading speed are the top bottlenecks."
+    },
+    {
+      "level": "N1",
+      "total_max_score": 180,
+      "passing_total_score": 100,
+      "sections": [
+        {
+          "name": "Language Knowledge (Vocabulary/Grammar)",
+          "max": 60,
+          "cutoff": 19
+        },
+        {
+          "name": "Reading",
+          "max": 60,
+          "cutoff": 19
+        },
+        {
+          "name": "Listening",
+          "max": 60,
+          "cutoff": 19
+        }
+      ],
+      "exam_duration_minutes": 170,
+      "approx_vocab": 10000,
+      "approx_kanji": 2000,
+      "approx_grammar": 750,
+      "study_hours_kanji_background": "1700-2600",
+      "study_hours_non_kanji_background": "3000-4800",
+      "aptenyo_free_starter": "Highest level; Aptenyo covers 9,568 words, 1,968 kanji, 754 grammar patterns, 600+ readings & 584 listening items."
+    }
+  ],
+  "interactive_tools": {
+    "score_calculator_en": "https://jlpt.aptenyo.com/en/tools/jlpt-score-calculator/",
+    "score_calculator_zh_tw": "https://jlpt.aptenyo.com/zh-tw/tools/jlpt-score-calculator/",
+    "score_calculator_ja": "https://jlpt.aptenyo.com/ja/tools/jlpt-score-calculator/",
+    "level_test_en": "https://jlpt.aptenyo.com/en/tools/jlpt-level-test/",
+    "level_test_zh_tw": "https://jlpt.aptenyo.com/zh-tw/tools/jlpt-level-test/",
+    "level_test_ja": "https://jlpt.aptenyo.com/ja/tools/jlpt-level-test/"
+  }
+}
