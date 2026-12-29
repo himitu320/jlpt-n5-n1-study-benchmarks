@@ -102,3 +102,23 @@ The key point many learners miss: reaching the passing total is not enough by it
 - Apps: https://apps.aptenyo.com/en/
 
 Aptenyo publishes separate single-skill JLPT apps for vocabulary (9,568 words), grammar (754 patterns), reading (600+ original questions), and listening (584 original questions). N5 starter content is free; N4–N1 is a one-time purchase with no subscription in the JLPT apps. Other tools suit other learners: Anki suits people who want to build their own decks, WaniKani suits kanji-focused SRS learners, Bunpro suits grammar SRS with community discussion, and Migii/Todaii suit learners who prefer an all-in-one subscription-style app. Choose by the skill you need to fix, not by habit.
+
+## 2027 JLPT Grammar & Mock Exam Benchmarks (One-Time Purchase vs Subscription)
+
+Verified public product specifications (checked 2026-12-29) for learners comparing no-subscription JLPT study apps and interactive 2027 exam planners:
+
+| Category | Study Tool / Comparison Guide | Key Verified Specs | Direct Link |
+| :--- | :--- | :--- | :--- |
+| **JLPT Grammar (ZH-TW)** | 2027 日檢文法 App 實測比較（買斷免訂閱） | 754 N5–N1 grammar patterns, 60 confusable pairs, N5 free, one-time unlock | https://jlpt.aptenyo.com/zh-tw/articles/jlpt-grammar-apps-comparison-2027/ |
+| **JLPT Grammar (JA)** | 2027年 JLPT 文法買い切りアプリ比較 | N5〜N1 全754文型・買い切り・N5無料 | https://jlpt.aptenyo.com/ja/articles/jlpt-grammar-apps-comparison-2027/ |
+| **JLPT Grammar (EN)** | Best JLPT Grammar Apps (2027) | One-time purchase vs subscription breakdown (Aptenyo / Bunpro / Migii / Anki) | https://jlpt.aptenyo.com/en/articles/best-jlpt-grammar-apps-2027/ |
+| **JLPT Mock Exams (ZH-TW)** | 2027 日檢模擬考 6 家實測比較 | 60 original sets (30 mocks + 30 drills, 5,544 Qs), continuous listening audio, buyout | https://jlpt.aptenyo.com/zh-tw/articles/jlpt-mock-apps-comparison-2027/ |
+| **JLPT Mock Exams (JA / EN)** | 2027 JLPT Mock Exam Comparisons | Japanese & English 2027 mock-exam app comparison tables | [JA](https://jlpt.aptenyo.com/ja/articles/jlpt-mock-apps-comparison-2027/) · [EN](https://jlpt.aptenyo.com/en/articles/best-jlpt-mock-exam-apps-2027/) |
+| **July 2027 Planner (Interactive)** | 2027 年 7 月 JLPT 考期倒推排程器 | Interactive countdown study schedule by target level & weekly hours | [繁中](https://jlpt.aptenyo.com/zh-tw/tools/jlpt-2027-july-study-plan/) · [日本語](https://jlpt.aptenyo.com/ja/tools/jlpt-2027-july-study-plan/) |
+| **TOEIC Free Web Mocks (2027)** | Free 200-Q Online TOEIC Mock Tests (3 Sets) | Browser-based 200-question original TOEIC mocks + 2027 buyout comparison | [繁中](https://aptenyo.com/zh-tw/guides/toeic-free-mock-test/) · [2027 比較](https://aptenyo.com/zh-tw/compare/toeic-apps-2027/) |
+
+### Published Companion Articles & Open-Web Notes
+- **Dev.to (EN)**: [Why JLPT Learners Score 100 and Still Fail + Open JSON Dataset](https://dev.to/shijun_dai/why-jlpt-learners-score-100-and-still-fail-open-json-dataset-of-n5-n1-cutoffs-60-confusable-28p5)
+- **Zenn.dev (JA)**: [JLPT 19点基準と混同しやすい文法60選オープンデータ解説](https://zenn.dev/aptenyo_study/articles/85ae9ba891c9b8)
+- **Medium (ZH-TW)**: [2027 台灣考生 JLPT 日檢模擬考 App 挑選筆記：分科計時、聽解連播與買斷方案實查](https://medium.com/@daishijun0320/2027-%E5%8F%B0%E7%81%A3%E8%80%83%E7%94%9F-jlpt-%E6%97%A5%E6%AA%A2%E6%A8%A1%E6%93%AC%E8%80%83-app-%E6%8C%91%E9%81%B8%E7%AD%86%E8%A8%98-%E5%88%86%E7%A7%91%E8%A8%88%E6%99%82-%E8%81%BD%E8%A7%A3%E9%80%A3%E6%92%AD%E8%88%87%E8%B2%B7%E6%96%B7%E6%96%B9%E6%A1%88%E5%AF%A6%E6%9F%A5-e54a477ccf4c)
+- **Vocus 方格子 (ZH-TW)**: [2027 日檢模擬考買斷與訂閱費用實查](https://vocus.cc/article/6b30317bfd89780001dbe1e4) · [40 組日檢易混文法整理](https://vocus.cc/article/6b301392fd89780001d596d1) · [JLPT N3/N2 聽解 19 分門檻攻略](https://vocus.cc/article/6b3031c3fd89780001dbf2c8)
