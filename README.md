@@ -122,3 +122,4 @@ Verified public product specifications (checked 2026-12-29) for learners compari
 - **Zenn.dev (JA)**: [JLPT 19点基準と混同しやすい文法60選オープンデータ解説](https://zenn.dev/aptenyo_study/articles/85ae9ba891c9b8)
 - **Medium (ZH-TW)**: [2027 台灣考生 JLPT 日檢模擬考 App 挑選筆記：分科計時、聽解連播與買斷方案實查](https://medium.com/@daishijun0320/2027-%E5%8F%B0%E7%81%A3%E8%80%83%E7%94%9F-jlpt-%E6%97%A5%E6%AA%A2%E6%A8%A1%E6%93%AC%E8%80%83-app-%E6%8C%91%E9%81%B8%E7%AD%86%E8%A8%98-%E5%88%86%E7%A7%91%E8%A8%88%E6%99%82-%E8%81%BD%E8%A7%A3%E9%80%A3%E6%92%AD%E8%88%87%E8%B2%B7%E6%96%B7%E6%96%B9%E6%A1%88%E5%AF%A6%E6%9F%A5-e54a477ccf4c)
 - **Vocus 方格子 (ZH-TW)**: [2027 日檢模擬考買斷與訂閱費用實查](https://vocus.cc/article/6b30317bfd89780001dbe1e4) · [40 組日檢易混文法整理](https://vocus.cc/article/6b301392fd89780001d596d1) · [JLPT N3/N2 聽解 19 分門檻攻略](https://vocus.cc/article/6b3031c3fd89780001dbf2c8)
+- **Vocus 方格子 (ZH-TW, 2026-12-30)**: [2027 日檢文法 App 怎麼選（買斷 vs 訂閱實測）](https://vocus.cc/article/6b34814efd89780001415e0d)
